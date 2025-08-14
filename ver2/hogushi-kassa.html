@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ほぐしカッササロン</title>
+  <meta name="description" content="痛くない、やさしい ほぐしカッサ。初めての方でも安心のカッサ体験サロン。">
+  <style>
+    :root{
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted:#64748b;
+      --line:#e2e8f0;
+      --accent:#10b981;
+      --accent-2:#14b8a6;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", Arial, sans-serif;
+      color:var(--ink);
+      background: linear-gradient(180deg, #ffffff 0%, var(--bg) 100%);
+      line-height:1.6;
+    }
+    a{color:inherit}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    .btn{display:inline-block;padding:12px 18px;border-radius:16px;border:1px solid var(--line);background:#fff;font-weight:600;text-decoration:none}
+    .btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+    .btn.secondary{background:#eef2ff}
+    .badge{display:inline-block;font-size:12px;background:#e6fffa;color:#0f766e;padding:4px 10px;border-radius:999px}
+    header.hero{position:relative;overflow:hidden}
+    .blob1,.blob2{
+      position:absolute;filter:blur(80px);opacity:.6;pointer-events:none;
+    }
+    .blob1{top:-80px;right:-120px;width:480px;height:480px;background:#ccfbf1;border-radius:50%}
+    .blob2{bottom:-120px;left:-140px;width:520px;height:520px;background:#d1fae5;border-radius:50%}
+    .hero-inner{padding:80px 0;text-align:center}
+    h1{font-size:clamp(28px,4vw,44px);line-height:1.2;margin:16px 0 12px}
+    p.lead{color:var(--muted);max-width:700px;margin:0 auto 18px}
+    .hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+    .note{font-size:12px;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:8px;margin-top:8px}
+    section{padding:56px 0}
+    h2{font-size:28px;margin:0 0 8px}
+    .muted{color:var(--muted)}
+    .grid{display:grid;gap:16px}
+    .grid-3{grid-template-columns:repeat(1,1fr)}
+    .grid-2{grid-template-columns:repeat(1,1fr)}
+    @media(min-width:768px){.grid-3{grid-template-columns:repeat(3,1fr)}.grid-2{grid-template-columns:repeat(2,1fr)}}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 8px rgba(15,23,42,.03)}
+    .card .content{padding:18px}
+    .card h3{font-size:18px;margin:0 0 8px}
+    .menu-card .footer{display:flex;align-items:center;justify-content:space-between;padding-top:12px;margin-top:12px;border-top:1px solid var(--line)}
+    .tags{display:flex;gap:8px;flex-wrap:wrap}
+    .tag{font-size:12px;background:#f1f5f9;padding:4px 8px;border-radius:999px;color:#0f172a}
+    /* Flow cards */
+    .flow .card .content{min-height:96px}
+    /* FAQ (details/summary) */
+    details{border:1px solid var(--line);border-radius:12px;background:#fff;padding:12px}
+    details+details{margin-top:10px}
+    summary{cursor:pointer;font-weight:600}
+    /* Footer */
+    footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:14px}
+    nav.top{position:sticky;top:0;background:#ffffffcc;backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid var(--line);z-index:10}
+    .nav-inner{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:10px 0}
+    .nav-links{display:flex;gap:12px;flex-wrap:wrap}
+    .nav-links a{padding:8px 12px;border-radius:12px;text-decoration:none;border:1px solid transparent}
+    .nav-links a:hover{background:#f8fafc;border-color:var(--line)}
+    .section-sub{font-size:14px;color:var(--muted);margin-bottom:18px}
+    .option-grid .card .content{min-height:120px}
+  </style>
+</head>
+<body>
+  <nav class="top">
+    <div class="container nav-inner">
+      <div><strong>Hogushi Kassa</strong></div>
+      <div class="nav-links">
+        <a href="#menu">メニュー</a>
+        <a href="#flow">施術の流れ</a>
+        <a href="#faq">FAQ</a>
+        <a href="#about">セラピスト</a>
+        <a href="#contact">予約</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="blob1"></div><div class="blob2"></div>
+    <div class="container hero-inner">
+      <div class="badge">新しいカッサ体験</div>
+      <h1>痛くない、やさしい <strong>ほぐしカッサ</strong></h1>
+      <p class="lead">専門用語よりも、心地よさと実感を。コリをやわらげ、めぐりを整えて、施術後はすっと心まで晴れる——そんなカッサを目指しています。</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#contact">ご予約・お問い合わせ</a>
+        <a class="btn" href="#menu">メニューを見る</a>
+      </div>
+      <div class="note">初回の方限定：お試し30分コースあり</div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <div class="grid grid-3">
+        <div class="card"><div class="content">
+          <h3>優しく、痛みに配慮</h3>
+          <p class="muted">「痛そう」のイメージをくつがえす、やさしい圧とリズム。初めての方にも安心の施術です。</p>
+        </div></div>
+        <div class="card"><div class="content">
+          <h3>めぐりを整えてすっきり</h3>
+          <p class="muted">こわばりをほぐし、血のめぐりを促して、重だるさ・むくみ感を軽やかに。</p>
+        </div></div>
+        <div class="card"><div class="content">
+          <h3>施術後の晴れやかさ</h3>
+          <p class="muted">「終わったら心まで晴れた」そんな清々しさを大切にしています。笑顔でお迎えします。</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <h2>メニュー</h2>
+      <div class="section-sub">カッサを中心に、目的別にわかりやすく。※時間・価格はサンプルです。実際の内容に合わせて調整ください。</div>
+
+      <div class="grid grid-2">
+        <div class="card menu-card"><div class="content">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+            <h3>お試しカッサ（初めての方）</h3>
+            <div class="tags"><span class="tag">初回限定</span><span class="tag">おためし</span></div>
+          </div>
+          <p class="muted">まずは30分で“やさしいカッサ”を体験。抵抗がある方にもおすすめ。</p>
+          <ul>
+            <li>圧の好みを確認しながら、肩・首・背中まわりを中心に</li>
+            <li>施術前後の体感の違いチェック</li>
+          </ul>
+          <div class="footer"><div class="muted">30分</div><div style="font-weight:700">¥3,900</div></div>
+        </div></div>
+
+        <div class="card menu-card"><div class="content">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+            <h3>巡りカッサ（全身）</h3>
+            <div class="tags"><span class="tag">人気</span><span class="tag">全身</span></div>
+          </div>
+          <p class="muted">全身の疲れを流して、軽やかに。</p>
+          <ul>
+            <li>背中・肩・首・脚・腕・デコルテをバランスよく</li>
+            <li>重だるさ・慢性的なこわばりに</li>
+          </ul>
+          <div class="footer"><div class="muted">90分</div><div style="font-weight:700">¥12,000</div></div>
+        </div></div>
+
+        <div class="card menu-card"><div class="content">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+            <h3>ほぐれ巡りカッサ（首・肩 集中）</h3>
+            <div class="tags"><span class="tag">首肩</span><span class="tag">在宅ワーク</span></div>
+          </div>
+          <p class="muted">固まった首肩のコリをほぐして、血流を促します。</p>
+          <ul>
+            <li>首〜肩甲骨・デコルテを重点ケア</li>
+            <li>PC・スマホ疲れ、巻き肩が気になる方に</li>
+          </ul>
+          <div class="footer"><div class="muted">60分</div><div style="font-weight:700">¥8,800</div></div>
+        </div></div>
+
+        <div class="card menu-card"><div class="content">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+            <h3>すっきり脚カッサ（むくみケア）</h3>
+            <div class="tags"><span class="tag">脚</span><span class="tag">むくみ</span></div>
+          </div>
+          <p class="muted">脚の重だるさ・むくみ感をすっきり。</p>
+          <ul>
+            <li>太もも〜ふくらはぎ・足首まで流して軽やかに</li>
+            <li>立ち仕事・座りっぱなしの方に</li>
+          </ul>
+          <div class="footer"><div class="muted">60分</div><div style="font-weight:700">¥8,800</div></div>
+        </div></div>
+
+        <div class="card menu-card"><div class="content">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+            <h3>潤いカッサ（フェイス＆デコルテ）</h3>
+            <div class="tags"><span class="tag">フェイス</span><span class="tag">ツヤ感</span></div>
+          </div>
+          <p class="muted">めぐりがよくなることで、肌のツヤ・明るさを後押し。</p>
+          <ul>
+            <li>やさしいタッチでフェイスライン・耳まわり・デコルテ</li>
+            <li>仕上げに保湿オイルでしっとり</li>
+          </ul>
+          <div class="footer"><div class="muted">45分</div><div style="font-weight:700">¥7,500</div></div>
+        </div></div>
+
+        <div class="card menu-card"><div class="content">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+            <h3>育毛カッサ（ヘッド集中）</h3>
+            <div class="tags"><span class="tag">ヘッド</span><span class="tag">リフレッシュ</span></div>
+          </div>
+          <p class="muted">頭皮を心地よく刺激。リフレッシュ＆ヘアケアの第一歩に。</p>
+          <ul>
+            <li>前頭部〜側頭部〜後頭部まで丁寧に</li>
+            <li>目の疲れ・思考過多ですっきりしたい方に</li>
+          </ul>
+          <div class="footer"><div class="muted">40分</div><div style="font-weight:700">¥6,800</div></div>
+        </div></div>
+      </div>
+
+      <div style="margin-top:28px">
+        <h3 style="font-size:20px;margin-bottom:8px">オプション</h3>
+        <div class="grid grid-3 option-grid">
+          <div class="card"><div class="content">
+            <h3 style="font-size:16px">泡洗顔（フェイス）</h3>
+            <p class="muted">やさしい泡で古い角質をオフして、カッサ後のしっとり感を後押し。</p>
+            <div style="font-weight:700;margin-top:8px">+¥1,500</div>
+          </div></div>
+          <div class="card"><div class="content">
+            <h3 style="font-size:16px">アロマブレンド</h3>
+            <p class="muted">その日の気分・体調に合わせた精油でリラックス度UP。</p>
+            <div style="font-weight:700;margin-top:8px">+¥800</div>
+          </div></div>
+          <div class="card"><div class="content">
+            <h3 style="font-size:16px">延長10分</h3>
+            <p class="muted">気になる部位をもう少し丁寧に。</p>
+            <div style="font-weight:700;margin-top:8px">+¥1,200</div>
+          </div></div>
+        </div>
+      </div>
+
+      <div style="margin-top:32px">
+        <h3 style="font-size:20px;margin-bottom:8px">カッサを使わないコース</h3>
+        <div class="grid grid-2">
+          <div class="card menu-card"><div class="content">
+            <h3>マッスルリリース</h3>
+            <p class="muted">足裏から首まわりまで、手技でしっかり筋肉をほぐします。</p>
+            <ul>
+              <li>硬さ・左右差をチェックしながら、ていねいに解放</li>
+              <li>散歩や運動の後のケアにも</li>
+            </ul>
+            <div class="footer"><div class="muted">60分</div><div style="font-weight:700">¥8,500</div></div>
+          </div></div>
+          <div class="card menu-card"><div class="content">
+            <h3>セラピューティックタッチ（アロマ）</h3>
+            <p class="muted">香りの力で深くリラックス。呼吸が整うケアです。</p>
+            <ul>
+              <li>やさしい圧で自律神経のバランスを意識</li>
+              <li>おやすみ前のメンテナンスに</li>
+            </ul>
+            <div class="footer"><div class="muted">45分</div><div style="font-weight:700">¥6,900</div></div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="container">
+      <h2>施術の流れ</h2>
+      <div class="grid grid-3 flow">
+        <div class="card"><div class="content"><h3>1. カウンセリング</h3><p class="muted">お悩み・お好みの圧を確認します。</p></div></div>
+        <div class="card"><div class="content"><h3>2. ウォームアップ</h3><p class="muted">軽い手技でからだを温め、めぐりやすく。</p></div></div>
+        <div class="card"><div class="content"><h3>3. ほぐしカッサ</h3><p class="muted">やさしい圧でコリをゆるめ、流れを促します。</p></div></div>
+        <div class="card"><div class="content"><h3>4. アフター</h3><p class="muted">体感の変化共有とホームケアの簡単アドバイス。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <h2>よくある質問</h2>
+      <details>
+        <summary>カッサは痛いですか？</summary>
+        <div class="muted">当サロンのカッサは「痛みを避けたやさしい施術」が前提です。圧はその場で調整しますのでご安心ください。</div>
+      </details>
+      <details>
+        <summary>どのメニューを選べばよいか迷います</summary>
+        <div class="muted">初めての方は「お試しカッサ」がおすすめ。お悩み（首肩・脚のむくみ・フェイスなど）に合わせて当日一緒に決められます。</div>
+      </details>
+      <details>
+        <summary>敏感肌でも大丈夫？</summary>
+        <div class="muted">オイルや精油は低刺激のものを使用し、パッチチェックも可能です。ご不安は事前にお知らせください。</div>
+      </details>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="grid grid-2" style="align-items:center">
+        <div>
+          <h2>セラピストについて</h2>
+          <p class="muted">「痛くないほぐしカッサ」で、施術後の清々しさと笑顔をお届けします。専門用語よりも、わかりやすい説明と対話を大切にしています。</p>
+          <ul class="muted">
+            <li>初めてでも安心の丁寧なカウンセリング</li>
+            <li>強さ・圧はその場で細かく調整</li>
+            <li>笑顔で心まで晴れる時間を</li>
+          </ul>
+        </div>
+        <div class="card"><div class="content">
+          <h3 id="contact">ご予約・お問い合わせ</h3>
+          <p class="muted">LINE・フォーム・お電話のいずれかで承ります。営業日・時間はカレンダーをご確認ください。</p>
+          <div style="display:grid;grid-template-columns:1fr;gap:10px">
+            <a class="btn" href="tel:000-0000-0000">電話</a>
+            <a class="btn primary" href="#">Web予約</a>
+            <a class="btn" href="#">LINE</a>
+          </div>
+          <div class="muted" style="font-size:12px;margin-top:8px">※ キャンセルポリシー等は予約ページでご確認ください。</div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center">
+      <div>© <span id="y"></span> Hogushi Kassa Salon</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a href="#menu">メニュー</a><span>・</span>
+        <a href="#">利用規約</a><span>・</span>
+        <a href="#">プライバシー</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
