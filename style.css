@@ -30,6 +30,7 @@ h1 {
     margin: 0;
     display: flex;
     align-items: baseline;
+    justify-content: center;
     gap: 5px;
 }
 
@@ -59,20 +60,29 @@ a:hover {
     color: #8b7b73;
 }
 
-.button {
+.button, .btn {
     display: inline-block;
     background-color: #a08d83;
     color: #fff;
     padding: 12px 25px;
     border-radius: 5px;
-    text-transform: uppercase;
+    text-decoration: none;
     font-weight: bold;
     transition: background-color 0.3s ease;
+    border: none;
 }
 
-.button:hover {
+.button:hover, .btn:hover {
     background-color: #8b7b73;
 }
+
+.btn.primary {
+    background-color: #e0b2a0;
+}
+.btn.primary:hover {
+    background-color: #d0a290;
+}
+
 
 /* Header */
 header {
@@ -127,30 +137,14 @@ header nav ul li a:hover {
 
 /* Hero Section */
 #hero {
-    background: url('https://via.placeholder.com/1500x600/f0e6d6/8b7b73?text=Your+Relaxing+Space') no-repeat center center/cover;
-    color: #fff;
+    color: #5a4a42;
     text-align: center;
     padding: 100px 0;
     position: relative;
+    background-color: #fdfaf6;
 }
 
-#hero::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: rgba(0,0,0,0.3);
-}
-
-.hero-content {
-    position: relative;
-    z-index: 1;
-}
-
-#hero h2 {
-    color: #fff;
+#hero h1 {
     font-size: 3em;
     margin-bottom: 15px;
 }
@@ -158,17 +152,67 @@ header nav ul li a:hover {
 #hero p {
     font-size: 1.2em;
     margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
 }
+
+.badge {
+    display: inline-block;
+    font-size: 12px;
+    background: #e0b2a0;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 15px;
+}
+
+.note {
+    font-size: 12px;
+    color: #8b7b73;
+    margin-top: 8px;
+}
+
 
 /* About Section */
 #about {
     background-color: #fff;
+}
+
+/* Features Section */
+.features-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(1, 1fr);
+}
+@media(min-width: 768px){
+    .features-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+.feature-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    padding: 30px;
     text-align: center;
 }
+
 
 /* Menu Section */
 #menu {
     background-color: #fdfaf6;
+}
+
+.menu-grid {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(1, 1fr);
+}
+@media(min-width: 768px){
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 .menu-item {
@@ -176,35 +220,51 @@ header nav ul li a:hover {
     border-radius: 8px;
     box-shadow: 0 2px 10px rgba(0,0,0,0.05);
     padding: 30px;
-    margin-bottom: 30px;
-    text-align: center;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.menu-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 8px;
 }
 
 .menu-item h4 {
     color: #a08d83;
     font-size: 1.5em;
     margin-bottom: 10px;
+    text-align: left;
 }
 
-.menu-item .price {
+.menu-item-footer span {
     font-size: 1.2em;
     font-weight: bold;
     color: #5a4a42;
-    margin-bottom: 20px;
+}
+
+.menu-item p {
+    color: #5a4a42;
+    flex-grow: 1;
 }
 
 .menu-item ul {
     list-style: none;
     padding: 0;
     text-align: left;
-    max-width: 400px;
-    margin: 0 auto;
+    margin: 15px 0;
+    flex-grow: 1;
 }
 
 .menu-item ul li {
     margin-bottom: 5px;
     position: relative;
     padding-left: 20px;
+    color: #5a4a42;
 }
 
 .menu-item ul li::before {
@@ -214,59 +274,149 @@ header nav ul li a:hover {
     left: 0;
 }
 
-.menu-item .recommend {
-    font-weight: bold;
-    color: #a08d83;
-    margin-top: 20px;
+.menu-item-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 12px;
+    margin-top: auto;
+    border-top: 1px solid #eee;
 }
 
-/* Contact Section */
-#contact {
-    background-color: #fff;
-    text-align: center;
+.tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
 }
-
-.contact-form {
-    max-width: 600px;
-    margin: 0 auto;
-    text-align: left;
-}
-
-.form-group {
-    margin-bottom: 20px;
-}
-
-.form-group label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: bold;
+.tag {
+    font-size: 12px;
+    background: #f0e6d6;
+    padding: 4px 8px;
+    border-radius: 999px;
     color: #5a4a42;
 }
 
-.form-group input[type="text"],
-.form-group input[type="email"],
-.form-group textarea {
-    width: calc(100% - 20px);
-    padding: 10px;
-    border: 1px solid #ddd;
-    border-radius: 5px;
-    font-size: 1em;
-    font-family: 'Noto Serif JP', serif;
+.options-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(1, 1fr);
+}
+@media(min-width: 768px){
+    .options-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+.option-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    padding: 20px;
+    text-align: center;
+}
+.option-card h4 {
+    font-size: 1.2em;
+    margin-bottom: 8px;
+}
+.option-card .price {
+    font-weight: 700;
+    margin-top: 8px;
+    color: #5a4a42;
 }
 
-.contact-form button {
-    width: 100%;
+
+/* Flow Section */
+#flow {
+    background-color: #fff;
+}
+.flow-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(1, 1fr);
+}
+@media(min-width: 768px){
+    .flow-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+.flow-step {
+    text-align: center;
+}
+.flow-step h4 {
+    font-size: 1.2em;
+}
+
+/* FAQ Section */
+#faq {
+    background-color: #fdfaf6;
+}
+details {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background: #fff;
     padding: 15px;
-    font-size: 1.1em;
-    border: none;
+    margin-bottom: 10px;
+}
+summary {
     cursor: pointer;
+    font-weight: bold;
+    color: #5a4a42;
+}
+details[open] summary {
+    margin-bottom: 10px;
 }
 
-.contact-form .note {
-    font-size: 0.9em;
-    color: #888;
-    margin-top: 20px;
+
+/* Contact CTA Section */
+#contact-cta {
+    background-color: #fff;
 }
+.contact-cta-box {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    align-items: center;
+}
+@media(min-width: 768px){
+    .contact-cta-box {
+        grid-template-columns: 2fr 1fr;
+    }
+}
+.contact-cta-box .therapist-intro h2 {
+    text-align: left;
+}
+.contact-cta-box .therapist-intro p, .contact-cta-box .therapist-intro ul {
+    text-align: left;
+    color: #5a4a42;
+}
+.contact-cta-box .therapist-intro ul {
+    list-style: none;
+    padding-left: 0;
+}
+.contact-cta-box .therapist-intro ul li {
+     position: relative;
+    padding-left: 20px;
+}
+.contact-cta-box .therapist-intro ul li::before {
+    content: '•';
+    color: #a08d83;
+    position: absolute;
+    left: 0;
+}
+
+.contact-buttons {
+    background: #fdfaf6;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+}
+.contact-buttons .btn {
+    display: block;
+    margin-bottom: 10px;
+}
+.contact-buttons .btn:last-child {
+    margin-bottom: 0;
+}
+
 
 /* Footer */
 footer {
@@ -279,6 +429,16 @@ footer {
 
 footer p {
     margin: 0;
+}
+footer .container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: space-between;
+    align-items: center;
+}
+footer a {
+    color: #fff;
 }
 
 /* Responsive Design */
@@ -311,10 +471,10 @@ footer p {
     }
 
     #hero {
-        padding: 80px 0;
+        padding: 80px 20px;
     }
 
-    #hero h2 {
+    #hero h1 {
         font-size: 2.2em;
     }
 
@@ -336,71 +496,15 @@ footer p {
         font-size: 1.8em;
     }
 
-    #hero h2 {
+    #hero h1 {
         font-size: 1.8em;
     }
 
-    .button {
+    .button, .btn {
         padding: 10px 20px;
     }
 
     .reserve-button {
         padding: 8px 15px;
-    }
-}
-
-/* Therapist Section */
-#therapist {
-    background-color: #fff;
-    text-align: center;
-}
-
-.therapist-profile {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 40px;
-    margin-top: 40px;
-    text-align: left;
-    flex-wrap: wrap;
-}
-
-.therapist-photo {
-    width: 200px;
-    height: 200px;
-    border-radius: 50%;
-    background-color: #eee;
-    border: 5px solid #fff;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #888;
-    font-size: 0.9em;
-    flex-shrink: 0;
-}
-
-.therapist-intro {
-    max-width: 500px;
-}
-
-.therapist-intro h4 {
-    text-align: left;
-    margin-bottom: 10px;
-    font-size: 1.6em;
-}
-
-.therapist-intro p {
-    text-align: left;
-}
-
-@media (max-width: 768px) {
-    .therapist-profile {
-        flex-direction: column;
-        text-align: center;
-    }
-    .therapist-intro h4,
-    .therapist-intro p {
-        text-align: center;
     }
 }
